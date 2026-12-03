@@ -219,8 +219,7 @@ To start fresh, close TributaryGit and delete that folder.
 
 ## License and credits
 
-TributaryGit is free and licensed under the **MIT License**. It is based on the open-source Git client
-[SourceGit](https://github.com/sourcegit-scm/sourcegit) (MIT) and uses
+TributaryGit is free and licensed under the **MIT License**. It uses
 [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) (MIT).
 
 *Mendix and Studio Pro are trademarks of Mendix Technology B.V. (Siemens). TributaryGit is an independent project and

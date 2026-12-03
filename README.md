@@ -16,4 +16,4 @@ Downloads for **TributaryGit**, a Git client that understands Mendix apps. This 
 
 Builds are not code-signed yet: Windows shows "Unknown publisher" (More info → Run anyway) and macOS asks for confirmation the first time (right-click → Open).
 
-TributaryGit is based on [SourceGit](https://github.com/sourcegit-org/sourcegit) (MIT). Mendix and Studio Pro are trademarks of Mendix Technology B.V.; TributaryGit is not affiliated with Mendix.
+Mendix and Studio Pro are trademarks of Mendix Technology B.V.; TributaryGit is not affiliated with Mendix.
